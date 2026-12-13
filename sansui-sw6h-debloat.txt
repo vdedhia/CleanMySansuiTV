@@ -1,0 +1,43 @@
+# Sansui Android TV (ro.product.model "SW-22AE NF", device SW6H, Skyworth-built, MediaTek, Android 14 / API 34, build UTT1.250517.001)
+# Apply:   TV_ADB_BINARY=/opt/homebrew/bin/adb TV_HOST=192.168.29.210:5555 tools/disable.sh sansui-sw6h-debloat.txt
+# Undo:    TV_ADB_BINARY=/opt/homebrew/bin/adb TV_HOST=192.168.29.210:5555 tools/restore.sh sansui-sw6h-debloat.txt com.google.android.apps.tv.launcherx
+
+# --- Android ad & personalisation services ---
+com.android.adservices.api
+com.android.ondevicepersonalization.services
+com.android.federatedcompute.services
+
+# --- Telemetry & after-sale push ---
+com.android.tv.feedbackconsent
+com.google.android.partnersetup
+com.smartdevice.aftersale
+com.smartdevice.dailymanage
+
+# --- Skyworth / MediaTek content rows, ads, retail demos & setup leftovers ---
+com.smartdevice.recommendation
+com.smartdevice.leanbacklauncher.customizer
+com.mediatek.android.leanbacklauncher.partnercustomizer
+android.autoinstalls.config.google.gtvpai
+com.smartdevice.epopplayer
+fusion.android.tv.demo
+com.coocaa.demonow.lightining
+com.Smartdevice.emanual
+com.mstar.android.tv.disclaimercustomization
+com.smartdevice.myapp
+com.smartdevice.setupwraith
+com.google.android.onetimeinitializer
+
+# --- Unused non-TV bloat ---
+com.android.healthconnect.controller
+com.android.health.connect.backuprestore
+com.google.android.syncadapters.calendar
+com.android.dreams.basic
+com.android.printspooler
+com.google.android.play.games
+com.google.android.videos
+
+# --- Google TV setup wizard (Wi-Fi owned by uid system, verified; RecoveryActivity otherwise steals Home) ---
+com.google.android.tungsten.setupwraith
+
+# --- Stock Google TV home (replaced by custom CleanYourTV Material 3 launcher) ---
+com.google.android.apps.tv.launcherx

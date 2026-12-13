@@ -5,6 +5,10 @@ launcher/.gradle/
 launcher/build/
 launcher/app/build/
 launcher/local.properties
+phone-app/.gradle/
+phone-app/build/
+phone-app/app/build/
+phone-app/local.properties
 # your own TV's dumps (serial, android_id, device names) stay local
 backup/
 # session screenshots and working notes (may show the Wi-Fi name or account avatar) stay local
@@ -18,6 +22,7 @@ bench-results/
 
 # Generated install bundles and JVM crash reports stay out of contributions.
 *.apk
+!phone-app/app/src/main/assets/tvhome.apk
 *.aab
 launcher/hs_err_pid*.log
 launcher/replay_pid*.log

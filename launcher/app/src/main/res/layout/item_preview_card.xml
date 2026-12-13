@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="0dp"
+    android:layout_weight="1"
+    android:layout_height="68dp"
+    android:layout_marginStart="6dp"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:padding="6dp"
+    android:background="@drawable/preview_card_bg"
+    android:focusable="true"
+    android:focusableInTouchMode="true"
+    android:clickable="true">
+
+    <ImageView
+        android:id="@+id/previewPoster"
+        android:layout_width="60dp"
+        android:layout_height="46dp"
+        android:scaleType="centerCrop"
+        android:background="#26FFFFFF"
+        android:contentDescription="@null" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/previewTag"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingStart="5dp"
+            android:paddingEnd="5dp"
+            android:paddingTop="1dp"
+            android:paddingBottom="1dp"
+            android:singleLine="true"
+            android:textSize="9sp"
+            android:textAllCaps="true"
+            android:letterSpacing="0.06"
+            android:fontFamily="@string/font_medium"
+            android:textColor="#FFFFFFFF"
+            android:includeFontPadding="false" />
+
+        <TextView
+            android:id="@+id/previewItemTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="3dp"
+            android:maxLines="2"
+            android:ellipsize="end"
+            android:textColor="#FFFFFFFF"
+            android:textSize="11sp"
+            android:fontFamily="@string/font_medium"
+            android:includeFontPadding="false" />
+    </LinearLayout>
+</LinearLayout>

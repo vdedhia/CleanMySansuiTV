@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Clean My Sansui TV</string>
+    <string name="restore_btn">Restore</string>
+    <string name="back_btn">Back</string>
+    <string name="next_btn">Next</string>
+    <string name="finish_btn">Done</string>
+
+    <string name="step_1_title">Prepare Your TV</string>
+    <string name="step_2_title">Connect Over Wi-Fi</string>
+    <string name="step_3_title">Backup TV First</string>
+    <string name="step_4_title">Remove Ads &amp; Bloat</string>
+    <string name="step_5_title">Clean Home &amp; Secure</string>
+
+    <string name="step_1_subtitle">Follow these quick steps on your TV remote before connecting:</string>
+    <string name="step_2_subtitle">Make sure your phone and TV are on the same Wi-Fi network.</string>
+    <string name="step_3_subtitle">We save a full snapshot of your TV packages and settings before touching anything. Nothing is ever uninstalled.</string>
+    <string name="step_4_subtitle">Select ad tracking, telemetry, and retail demo bloat to safely disable. Core TV, Bluetooth, HDMI, and Play Store stay protected.</string>
+    <string name="step_5_subtitle">Optionally install the fast CleanTV Home launcher, then turn off USB debugging on your TV.</string>
+</resources>
