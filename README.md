@@ -28,6 +28,15 @@ cd phone-app
 
 See [`phone-app/README.md`](phone-app/README.md) for Google Play Store upload keystore signing and Play Console review notes.
 
+## Automatic GitHub APK Releases
+
+Merging a pull request into `main` (or pushing a `v*` tag / running the **Auto APK Release** workflow manually) automatically runs [`release.yml`](.github/workflows/release.yml) and publishes a GitHub Release with:
+- `CleanMySansuiTV-<tag>-phone-release.apk` (Android phone companion app)
+- `CleanMySansuiTV-<tag>-phone-debug.apk`
+- `CleanMySansuiTV-<tag>-phone.aab` (Android App Bundle)
+- `CleanMySansuiTV-<tag>-tv-launcher.apk` (Standalone TV Home APK)
+- `SHA256SUMS.txt`
+
 ## Upstream Credit
 
 Upstream base repository, Python ADB toolkit, core launcher base, and safety guards from [`Gathin23/cleanyourtv`](https://github.com/Gathin23/cleanyourtv) ([original upstream README](UPSTREAM_README.md)).
